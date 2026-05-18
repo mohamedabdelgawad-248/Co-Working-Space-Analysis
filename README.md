@@ -1,2 +1,12 @@
-# Co-Working-Space-Analysis
-Co-Working Space Analysis built with Power BI | DAX | Analyzes 12.9M revenue, 2K subscriptions and 24.46% churn rate across branches (2022-2024)
+# Co-Working Space Analysis 📊
+
+A Power BI dashboard analyzing co-working space performance across branches (2022-2024).
+
+## Tools
+Power BI | DAX | Data Modeling | Slicers
+
+## Key Metrics
+- Total Net Revenue: 12.934M
+- Total Subscriptions: 2K
+- Churn Rate: 24.46%
+-Month over Month Growth: 40.31%
